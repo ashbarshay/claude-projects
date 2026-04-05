@@ -1,0 +1,5 @@
+# macOS system file — created automatically by Mac, not useful to track
+.DS_Store
+
+# Local Claude Code settings — specific to your machine, shouldn't be shared
+.claude/settings.local.json

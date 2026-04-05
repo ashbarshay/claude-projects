@@ -1,0 +1,98 @@
+Top 5 Tips for Beginners Using Claude Code
+============================================
+
+These tips will help you get better results and avoid common beginner mistakes.
+
+---------------------------------------
+TIP 1: Use /plan before big tasks
+---------------------------------------
+
+What it does:
+  Puts Claude into "plan mode." Instead of immediately changing your code,
+  Claude will first explain WHAT it plans to do and WHY — then wait for
+  your approval before touching anything.
+
+Why it matters:
+  Without this, Claude might make changes you didn't expect. Using /plan
+  gives you a chance to review the approach and say "yes" or "actually,
+  do it differently."
+
+How to use it:
+  Just type /plan before describing your task.
+  Example: /plan  then press Enter, then describe what you want.
+
+---------------------------------------
+TIP 2: Use /clear when switching topics
+---------------------------------------
+
+What it does:
+  Clears the entire conversation so Claude starts with a blank slate.
+
+Why it matters:
+  Claude remembers everything you've said in the current session. If you
+  switch to a completely different topic, old context can confuse it and
+  lead to worse answers.
+
+How to use it:
+  Type /clear and press Enter. Then start your new question fresh.
+
+---------------------------------------
+TIP 3: Use /cost to track your usage
+---------------------------------------
+
+What it does:
+  Shows how many tokens (the unit Claude uses to measure text) you've
+  used in the current session.
+
+Why it matters:
+  If you're on a plan with limits, it's easy to use more than you realize.
+  Checking /cost occasionally helps you avoid hitting your limit mid-task.
+
+How to use it:
+  Type /cost and press Enter at any point during your session.
+
+---------------------------------------
+TIP 4: Use ! to run shell commands without leaving Claude Code
+---------------------------------------
+
+What it does:
+  If you start your message with !, Claude Code treats it as a terminal
+  command and runs it directly.
+
+Why it matters:
+  You don't have to switch windows to check your files or run code.
+  Everything stays in one place.
+
+Examples:
+  !ls           — lists files in your current folder
+  !python app.py  — runs your Python file
+  !git status   — checks your git status
+
+---------------------------------------
+TIP 5: Use @ to share a file with Claude instantly
+---------------------------------------
+
+What it does:
+  If you type @ followed by a file name, Claude automatically reads that
+  file and includes it in your prompt.
+
+Why it matters:
+  Instead of copying and pasting code into the chat, you can just reference
+  the file directly. Claude will read it and use it to answer your question.
+
+Example:
+  "Can you explain what this file does? @app.py"
+  Claude will read app.py and explain it to you.
+
+---------------------------------------
+BONUS: Be specific in your prompts
+---------------------------------------
+
+The more detail you give Claude, the better the results.
+
+Instead of:  "fix my code"
+Try:         "The function called calculate_total in app.py is returning
+              the wrong number. It should add up all the prices in the list
+              but it seems to be skipping the first item."
+
+Specific = better answers, fewer mistakes, less back-and-forth.

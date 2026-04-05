@@ -1,0 +1,93 @@
+Claude Code Slash Commands Reference
+======================================
+
+Slash commands are special instructions that start with "/" — they control how
+Claude Code behaves. Type any of these directly into the Claude Code prompt.
+
+---------------------------------------
+GETTING STARTED
+---------------------------------------
+
+/help
+  Shows a list of all available commands and what they do.
+  Use this when you forget what's available.
+
+/init
+  Scans your project and creates a CLAUDE.md file with notes about your code.
+  Use this the first time you open a new project.
+
+/config  (also: /settings)
+  Opens the Settings panel to adjust Claude's behavior.
+  Use this to change your preferences.
+
+/status
+  Shows your account info, current model, and Claude Code version.
+  Use this to check what you're running.
+
+---------------------------------------
+DURING A SESSION
+---------------------------------------
+
+/clear  (also: /reset, /new)
+  Clears the conversation so Claude starts fresh.
+  Use this when switching to a new topic.
+
+/compact
+  Shrinks the conversation history to save space, without fully clearing it.
+  Use this when the session gets long and slow.
+
+/cost
+  Shows how many tokens (units of text) have been used in this session.
+  Use this to track your usage.
+
+/plan
+  Enters "plan mode" — Claude will research and propose a plan BEFORE making changes.
+  Use this for bigger tasks so you can review first.
+
+/review
+  Asks Claude to review recently changed code for quality and mistakes.
+  Use this after writing code to catch problems.
+
+/model
+  Switch which AI model Claude Code is using (e.g., Opus, Sonnet, Haiku).
+  Use this if you want a faster or more powerful model.
+
+/fast
+  Toggles "fast mode" for quicker responses.
+  Use this when you want speed over depth.
+
+---------------------------------------
+WORKING WITH CODE
+---------------------------------------
+
+/diff
+  Shows a visual view of all code changes you haven't committed yet.
+  Use this to review what's changed before saving to git.
+
+/security-review
+  Analyzes your code changes for security problems.
+  Use this before sharing or deploying code.
+
+/doctor
+  Checks your Claude Code installation for problems.
+  Use this if something seems broken.
+
+---------------------------------------
+OTHER USEFUL COMMANDS
+---------------------------------------
+
+/memory
+  Edit your CLAUDE.md memory files — the notes Claude uses to remember things about you.
+  Use this to update or review what Claude knows.
+
+/mcp
+  Manage MCP servers (special tools that extend Claude's abilities).
+  Use this if you're connecting Claude to external tools.
+
+/feedback  (also: /bug)
+  Submit feedback or report a bug to Anthropic.
+  Use this if something doesn't work right.
+
+/exit  (also: /quit)
+  Closes Claude Code.
+  Use this when you're done working.

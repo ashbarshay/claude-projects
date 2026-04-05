@@ -1,0 +1,22 @@
+Day 2: The 5 Most Important Claude Code Commands
+=================================================
+
+1. /help
+   Shows a list of all available commands and what they do.
+   Use this whenever you're not sure what commands are available.
+
+2. /clear
+   Clears the conversation history so Claude starts fresh.
+   Use this when you want to start a new topic without old context getting in the way.
+
+3. /plan
+   Enters "plan mode" — Claude will research and propose a plan BEFORE making any changes.
+   Use this for bigger tasks so you can review the approach before any code is written.
+
+4. /cost
+   Shows how much of your subscription usage has been used in the current session.
+   Use this to keep track of your usage.
+
+5. /review
+   Asks Claude to review recently changed code for quality and suggest improvements.
+   Use this after writing code to catch mistakes and learn better practices.

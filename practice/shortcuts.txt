@@ -1,0 +1,99 @@
+Claude Code Keyboard Shortcuts Reference
+==========================================
+
+Keyboard shortcuts let you control Claude Code quickly without typing commands.
+These are the most useful ones to know as a beginner.
+
+---------------------------------------
+ESSENTIAL CONTROLS
+---------------------------------------
+
+Ctrl + C
+  Cancel whatever Claude is currently doing (stops a running response).
+  Use this if Claude goes off track and you want to stop it.
+
+Ctrl + D
+  Exit Claude Code completely.
+  Use this when you're done for the day.
+
+Ctrl + L
+  Redraw the screen if the display looks glitchy.
+  Use this if things look messed up visually.
+
+Ctrl + O
+  Toggle verbose output — shows more detail about what Claude is doing.
+  Use this for debugging or when you're curious what's happening.
+
+---------------------------------------
+NAVIGATION
+---------------------------------------
+
+Up Arrow / Down Arrow
+  Scroll through your previous commands (like command history in a terminal).
+  Use this to re-run or edit a previous prompt.
+
+Ctrl + R
+  Search your command history by typing part of a past command.
+  Use this to quickly find something you typed before.
+
+---------------------------------------
+TEXT EDITING (while typing your prompt)
+---------------------------------------
+
+Ctrl + K
+  Delete everything from the cursor to the end of the line.
+  Use this to quickly erase part of what you're typing.
+
+Ctrl + U
+  Delete everything from the cursor back to the start of the line.
+  Use this to clear what you've typed and start over.
+
+Alt + B  (Option + B on Mac)
+  Move the cursor back one word at a time.
+  Use this to navigate faster than pressing the left arrow repeatedly.
+
+Alt + F  (Option + F on Mac)
+  Move the cursor forward one word at a time.
+  Use this to jump ahead while editing.
+
+---------------------------------------
+MULTILINE INPUT (typing on multiple lines)
+---------------------------------------
+
+\ + Enter
+  Start a new line without submitting your message.
+  Works in any terminal — the safest way to type multiline prompts.
+
+Option + Enter  (Mac only)
+  Another way to add a new line without submitting.
+
+Shift + Enter
+  Adds a new line in some terminals (iTerm2, Ghostty, WezTerm, Kitty).
+
+---------------------------------------
+SPECIAL MODES
+---------------------------------------
+
+Shift + Tab
+  Cycles through permission modes (what Claude is allowed to do automatically).
+  Use this if you want Claude to ask for less or more permission.
+
+Option + P  (Mac)  /  Alt + P  (Windows/Linux)
+  Quickly switch to a different AI model.
+
+Option + T  (Mac)  /  Alt + T  (Windows/Linux)
+  Toggle "extended thinking" — Claude spends more time reasoning before answering.
+  Use this for tricky problems.
+
+---------------------------------------
+SPECIAL PROMPT SHORTCUTS
+(type these at the START of your message)
+---------------------------------------
+
+!  (exclamation mark)
+  Runs a shell command directly. Example: !ls  shows the files in your folder.
+  Use this to run terminal commands without leaving Claude Code.
+
+@  (at symbol)
+  Reference a file so Claude reads it automatically.
+  Example: @myfile.py — tells Claude to read that file as part of your prompt.
